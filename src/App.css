@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+@scope (.app-container) {
+    :scope {
+        position: relative;
+        height: 100vh;
+        overflow: hidden;
+    }
+
+    .canvas {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+    }
+
+    @scope(.controls) {
+        :scope {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            background: rgba(255, 255, 255, 0.5);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+            font-size: 1.25em;
+        }
+
+        .slider {
+            flex-grow: 1;
+        }
+
+        .button {
+            cursor: pointer;
+        }
+
+        .github.button {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 6px 12px;
+            background: rgba(255, 255, 255, 0.7);
+            border: 1px solid rgba(0, 0, 0, 0.2);
+            border-radius: 6px;
+            text-decoration: none;
+            color: inherit;
+            transition: background 0.2s, box-shadow 0.2s;
+        }
+
+        .github.button:hover {
+            background: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+        }
+
+        input[type="checkbox"] {
+            width: 1.5em;
+            height: 1.5em;
+        }
+    }
+}
+
+.player-title {
+    background: rgba(0, 0, 0, 0.1);
+    color: rgba(255, 255, 255, 0.5);
+    border-radius: 6px;
+    font-size: 12px;
+    user-select: none;
+    padding: 5px 8px;
+    white-space: nowrap;
+    font-family: sans-serif;
+}
